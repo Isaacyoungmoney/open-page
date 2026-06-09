@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: system-ui
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(14, 14, 33);
+}
+.main{
+    display: flex;
+    background-color: white;
+    width: 1000px;
+    height: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0, 1);
+    background-color: rgb(23, 23, 65);
+    
+}
+.insight{
+    width: 50%;
+    color: white;
+    padding: 60px;
+}
+.color{
+    color: purple;
+}
+.picture{
+    width: 50%;
+    background: linear-gradient(rgba(151, 15, 151, 0.4)),url(../images/image-header-desktop.jpg);
+}
+img{
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.paragraph{
+    font-size: 15px;
+    margin-top: 5px;
+    width: 350px;
+}
+.stats{
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-top: 30px;
+}
